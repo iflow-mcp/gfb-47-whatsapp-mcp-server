@@ -1,5 +1,5 @@
 {
-  "name": "whatsapp-mcp-server",
+  "name": "@iflow-mcp/gfb-47-whatsapp-mcp-server",
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
@@ -10,7 +10,7 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "description": "",
+  "description": "WhatsApp MCP Server - A Model Context Protocol server for WhatsApp automation",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.8.0",
     "zod": "^3.24.2"
@@ -19,5 +19,8 @@
     "@types/node": "^22.13.14",
     "typescript": "^5.8.2"
   },
-  "type": "module"
+  "type": "module",
+  "bin": {
+    "iflow-mcp_gfb-47-whatsapp-mcp-server": "./dist/index.js"
+  }
 }
